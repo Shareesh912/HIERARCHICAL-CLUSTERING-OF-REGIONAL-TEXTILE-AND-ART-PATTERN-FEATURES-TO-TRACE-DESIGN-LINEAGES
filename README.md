@@ -1,0 +1,2 @@
+# HIERARCHICAL-CLUSTERING-OF-REGIONAL-TEXTILE-AND-ART-PATTERN-FEATURES-TO-TRACE-DESIGN-LINEAGES
+This project uses image processing and hierarchical clustering  group regional textile and  patterns based on visual features such as colour, texture, edges, and shapes. It applies different clustering methods and generates dendrograms, PCA visualizations, and feature reports to explore design similarities and possible regional design connections.
